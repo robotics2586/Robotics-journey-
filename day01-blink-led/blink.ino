@@ -1,4 +1,4 @@
-day 1 blinking led project using 1 led, 1 resistor 250k ohm , 1 arduino uno, and 1 breadboard
+/*day 1 blinking led project using 1 led, 1 resistor 250k ohm , 1 arduino uno, and 1 breadboard*/
 
 
 // C++ code
