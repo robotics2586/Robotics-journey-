@@ -1,3 +1,4 @@
+/* SOS code for a blinking led */
 void setup()
 {
 pinMode(12 , OUTPUT);
