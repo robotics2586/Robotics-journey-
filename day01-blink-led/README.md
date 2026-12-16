@@ -45,3 +45,29 @@ I truly hope the day comes when I can proudly say: *I am a robotics engineer, an
 - Tracing code line by line to find logic bugs
 
 Built with Tinkercad. Code: `alternate.ino`
+
+## Day 4: LEDs and Resistors (Tinkercad)
+
+### What I built
+- 3 red LEDs with a 9V battery, in parallel and then in series
+
+### What I learned
+- A 5mm LED can take about 20mA max. I chose 15mA to stay safe.
+- Current must be in amperes in the formula, so 15mA = 15 / 1000 = 0.015A.
+- Resistor formula: R = (V supply - V LED) / I. A red LED drops about 2V.
+
+**Parallel circuit**
+- Each LED has its own resistor.
+- R = (9 - 2) / 0.015 = 467 ohm, so I used 470 ohm and all 3 LEDs lit properly.
+- I then lowered the resistors to 220 ohm to see the effect. Current per LED became about 32mA (7 / 220), which is above 20mA, and Tinkercad showed a warning icon.
+
+**Series circuit**
+- 3 LEDs x 2V = 6V, so the resistor gets 9 - 6 = 3V.
+- R = 3 / 0.015 = 200 ohm. I used 220 ohm and all 3 LEDs lit.
+- In series only one resistor is needed.
+
+**Arduino Uno**
+- The same warning icon appeared in my Arduino circuit, which I think means too much current. I still need to find the exact cause, because it appeared even with 2 LEDs.
+
+### Next
+- Find out why the warning appears on the Arduino circuit with 2 LEDs.
